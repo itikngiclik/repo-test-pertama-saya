@@ -8,7 +8,9 @@ def kali(a, b):
     return a * b
 
 def bagi(a, b):
-    # BUG: Tidak handle pembagian dengan nol!
+    # FIX: handle division by zero
+    if b == 0:
+        return "Error: tidak bisa membagi dengan nol!"
     return a / b
 
 def main():
